@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Database
+*.db
+*.sqlite
+
+# Certificates
+certs/
+
+# Filesystem bucket files
+uploads/
+
+# Embedded frontend
+frontend/dist/*
+!frontend/dist/.gitkeep
